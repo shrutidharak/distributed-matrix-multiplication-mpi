@@ -44,7 +44,7 @@ The program executes matrix multiplication using MPI processes and displays the 
 
 The source code is available in `matrix.c`.
 
-## 8. Author
+## 8. Submitted by
 
 Shrutidhara Tasa
 B.Tech CSE
